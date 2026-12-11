@@ -12,7 +12,10 @@ namespace EscrowMM
             decimal betrag = decimal.Parse(Console.ReadLine()!);
 
             decimal gebuehr = betrag * GebuhrenSatz;
-            Console.WriteLine($"Gebühr ({GebuhrenSatz:P1}): CHF {gebuehr:F2}");
+            decimal total = betrag - gebuehr;
+
+            Console.WriteLine($"Gebühr: CHF {gebuehr:F2}");
+            Console.WriteLine($"Auszahlung nach Gebühr: CHF {total:F2}");
         }
     }
 }
