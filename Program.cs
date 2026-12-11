@@ -8,11 +8,11 @@ namespace EscrowMM
 
         static void Main(string[] args)
         {
-            Console.Write("Trade Betrag in CHF: ");
+            Console.Write("Trade-Betrag in CHF: ");
             decimal betrag = decimal.Parse(Console.ReadLine()!);
 
             decimal gebuehr = betrag * GebuhrenSatz;
-            Console.WriteLine($"Gebuehr: CHF {gebuehr:F2}");
+            Console.WriteLine($"Gebühr ({GebuhrenSatz:P1}): CHF {gebuehr:F2}");
         }
     }
 }
